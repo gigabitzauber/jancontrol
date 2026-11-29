@@ -184,4 +184,5 @@ See [docs/how_to_use.md](docs/how_to_use.md) on how to configure Thinkpad suppor
 ## Note on chosen technology
 
 Arguably Java and Spring Boot are a bad choice for such a tool. However, this has been chosen because this tool serves
-as a training project. Think of it as a Java/SpringBoot Kata.
+as a training project. Think of it as a Java / Spring
+Boot [kata](https://en.wikipedia.org/wiki/Kata#Outside_martial_arts).
