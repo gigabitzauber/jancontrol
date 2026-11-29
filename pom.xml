@@ -8,7 +8,7 @@
         <version>1.1.1</version>
     </parent>
     <artifactId>jancontrol</artifactId>
-    <version>0.7.3</version>
+    <version>0.7.4-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <name>jancontrol</name>
